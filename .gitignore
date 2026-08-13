@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Testing local database
+client/uploaded-music.db

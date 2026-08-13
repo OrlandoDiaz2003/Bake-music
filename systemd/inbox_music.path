@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch for sentinel file when music is uploaded
+
+[Path]
+PathExists=/srv/navidrome/inbox_music/.upload_successful
+Unit=music-to-navidrome.service
+
+[Install]
+WantedBy=multi-user.target
